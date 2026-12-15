@@ -1,0 +1,895 @@
+.header{
+  display: flex;
+  align-items: center;
+  padding: 30px;
+  background-color: #fff5f5;
+}
+.nav-link a{
+  color: inherit;
+  text-decoration: none;
+}
+.my-link {
+  display: flex;
+  align-items: center;
+  padding: 20px;
+  background-color: #fff5f5;
+  text-decoration: none;
+}
+a{
+  text-decoration: none;
+}
+a:link {
+  color: #e60023;
+}
+a:visited {
+  color: #9d0018;
+}
+a:hover {
+  color: #ff334f;
+}
+.login{
+  align-items: center;
+  justify-content: center;
+}
+.div-form{
+  border-style: solid;
+  border-width: thin;
+  font-size: 20px;
+  padding: 28px 32px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  width: 100%;
+  height: 100%;
+  border-color: #f0b8c0;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  box-shadow: 0 4px 18px rgba(160, 0, 25, 0.08);
+}
+.div-form .form-control{
+  min-height: 48px;
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid #d9dfe8;
+  border-radius: 8px;
+  background-color: #ffffff;
+  font-size: 16px;
+}
+.div-form .form-control:focus{
+  border-color: #e60023;
+  box-shadow: 0 0 0 3px rgba(230, 0, 35, 0.12);
+}
+.div-form .form-group{
+  margin-bottom: 16px;
+}
+.div-form .error{
+  margin-top: 5px;
+  margin-bottom: 0;
+  color: #e60023;
+  font-size: 13px;
+}
+.login-form input{
+  margin: 2px;
+}
+.smalltext{
+  font-size:14px;
+  font-weight: bold;
+  color: #522a27;
+}
+.columndiv1{
+  border-color: #f0b8c0;
+  font-size: xx-large;
+  background-color: #ffffff;
+  height: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.columndiv2{
+  border-color: #d9dfe8;
+  font-size: xx-large;
+  height: auto;
+  padding: 20px;
+}
+.loginImage{
+  height: 100%; width:100%;
+}
+.appTitle{
+  text-align: center;
+  color: #e60023;
+}
+.formrow{
+  background-color: #fff5f5;
+  padding: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.side{
+  display:flex;
+  vertical-align: top;
+}
+.checkbox{
+  width: 25px;
+  height: 25px;
+}
+.button {
+  text-align: center;
+  padding: 12px;
+  width: 100%;
+  background-color: #e60023;
+  border-style: none;
+  border-radius: 8px;
+  color: #ffffff;
+}
+body{
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+}
+.navigation{
+  background-color: #fff5f5;
+  height: 75px;
+  font-weight: bolder;
+  color:#9d0018;
+}
+.logo{
+  width:150px;
+  height: 70px;
+}
+.footer{
+  display: flex;
+  background-color: #e60023;
+  height: 100px;
+  color:#ffffff;
+  justify-content: center;
+  align-items: center;
+  font-weight: bolder;
+  flex-shrink: 0;
+}
+.socialmedia{
+ width:100px;
+ height: 100px;
+}
+.userImage{
+  width:100px;
+  height: 100px;
+  border-radius: 50%;
+}
+.userInfos{
+  padding: 20px;
+  text-align: center;
+}
+.page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+.main{
+  flex-grow: 1;
+  min-height: 400px;
+}
+.sharePosts{
+  padding-top: 10px;
+  height: 200px;
+  border-style: solid;
+  border-width: thin;
+  margin-top: 10px;
+  border-color: #f0b8c0;
+  text-align: center;
+}
+.inputPost{
+  margin-right: 10px;
+  width: 80%;
+  border-color:#e60023;
+}
+.input-button-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.postButton{
+  background-color:#e60023;
+}
+.dept{
+  display: flex;
+  flex-direction: row;
+  margin-top: 10px;
+}
+.selectDept .selectDept{
+  width: 10%;
+}
+.postUserImage{
+  width: 50px;
+  height: 50px;
+  margin: 10px;
+}
+.postsContainer{
+  display: flex;
+  flex-direction: column;
+}
+.post {
+  display: flex;
+  flex-direction: column;
+  height: auto;
+  width: 100%;
+}
+.postMsg{
+  padding: 20px;
+  border: 1px solid rgb(244, 241, 241);
+}
+.postedBy{
+  padding: 10px;
+  background-color: #fff5f5;
+  border-radius: 10px;
+}
+.postByName{
+  font-weight: bolder;
+  font: optional;
+}
+.postDate{
+  margin-left: 5px;
+}
+.navs{
+  padding:10px;
+}
+.userName{
+  font-weight: bold;
+}
+.likes{
+  padding:5px;
+}
+.error{
+  color: red;
+  font-size: small;
+}
+
+
+/* BloodConnect login styling using the existing Login component */
+.login {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 78vh;
+  padding: 24px 12px;
+  background-color: #ffffff;
+}
+.login .container {
+  width: 100%;
+  max-width: 460px;
+}
+.login .container > form {
+  width: 100%;
+  padding: 28px 26px;
+  background: #ffffff;
+  border: 1px solid #dce3ee;
+  border-radius: 12px;
+  box-shadow: 0 5px 22px rgba(16, 26, 58, 0.08);
+}
+.login .container > form .row {
+  justify-content: center;
+}
+.login .container > form .col-md-3 {
+  flex: 0 0 100%;
+  width: 100%;
+  max-width: 100%;
+}
+.login .container > form img {
+  display: block;
+  width: 230px;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto 18px;
+}
+.login .container > form .form-group {
+  margin-bottom: 16px;
+}
+.login .container > form label {
+  display: block;
+  margin-bottom: 7px;
+  color: #101a3a;
+  font-weight: 600;
+}
+.login .container > form .form-control {
+  min-height: 44px;
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #d9dfe8;
+  border-radius: 7px;
+  background-color: #ffffff;
+  font-size: 16px;
+}
+.login .container > form .form-control:focus {
+  border-color: #e60023;
+  box-shadow: 0 0 0 3px rgba(230, 0, 35, 0.12);
+}
+.login .container > form .btn {
+  width: 100%;
+  min-height: 44px;
+  border: 0;
+  border-radius: 7px;
+  background-color: #e60023;
+  font-weight: 600;
+}
+.login .smalltext {
+  margin-top: 15px;
+  text-align: center;
+  font-weight: 400;
+}
+.login .smalltext a {
+  color: #e60023;
+  font-weight: 600;
+}
+
+
+/* Blood donation journey pages */
+.donation-page {
+  max-width: 960px;
+  padding: 18px 15px 30px;
+}
+
+.donation-panel {
+  width: 100%;
+  margin: 12px auto;
+  padding: 28px;
+  background: #ffffff;
+  border: 1px solid #dce4ee;
+  border-radius: 9px;
+  box-shadow: 0 4px 18px rgba(16, 26, 58, 0.05);
+}
+
+.donation-heading {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.donation-heading h2 {
+  color: #101a3a;
+  font-size: 25px;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.donation-heading p {
+  color: #1554a5;
+  font-size: 16px;
+  margin-bottom: 0;
+}
+
+.donation-heading-left {
+  text-align: left;
+}
+
+.donation-primary-button {
+  display: block;
+  width: 100%;
+  min-height: 44px;
+  margin-top: 22px;
+  background: #e60023 !important;
+  border: 1px solid #e60023 !important;
+  border-radius: 6px !important;
+  color: #ffffff !important;
+  font-weight: 600 !important;
+}
+
+.donation-primary-button:hover,
+.donation-primary-button:focus {
+  background: #c9001e !important;
+  border-color: #c9001e !important;
+}
+
+.donation-primary-button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.donation-note {
+  margin: 14px 0 0;
+  color: #64748b;
+  font-size: 13px;
+  text-align: center;
+}
+
+.blood-type-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  max-width: 620px;
+  margin: 0 auto;
+}
+
+.blood-type-card {
+  min-height: 100px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  border: 1px solid #e3e8ef;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #101a3a;
+  font-size: 20px;
+  font-weight: 700;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.blood-type-card:hover,
+.blood-type-selected {
+  border: 2px solid #e60023;
+  background: #fff5f5;
+}
+
+.blood-drop-icon {
+  display: inline-block;
+  width: 19px;
+  height: 23px;
+  background: #e60023;
+  border-radius: 50% 50% 50% 0;
+  transform: rotate(-45deg);
+}
+
+.health-question-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.health-question-row {
+  display: grid;
+  grid-template-columns: 42px minmax(150px, 1fr) auto;
+  align-items: center;
+  gap: 12px;
+  min-height: 54px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #eef1f5;
+}
+
+.health-question-icon {
+  color: #e60023;
+  font-size: 29px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.health-question-text {
+  color: #164b91;
+  font-size: 15px;
+}
+
+.health-answer-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.health-answer-buttons .btn {
+  min-width: 58px;
+  min-height: 38px;
+  border-radius: 6px;
+}
+
+.health-answer-buttons .answer-button {
+  color: #101a3a !important;
+  border-color: #dce4ee !important;
+  background: #ffffff !important;
+}
+
+.health-answer-buttons .answer-selected {
+  color: #e60023 !important;
+  border: 1px solid #e60023 !important;
+  background: #fff5f5 !important;
+}
+
+.donor-details-panel {
+  max-width: 700px;
+}
+
+.donor-detail-field {
+  display: grid;
+  grid-template-columns: 190px minmax(180px, 1fr);
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 22px;
+}
+
+.donor-detail-field > label {
+  margin: 0;
+  color: #101a3a;
+  font-weight: 500;
+}
+
+.donor-detail-field .form-control {
+  min-height: 42px;
+  border-color: #dce4ee;
+}
+
+.donor-radio-group {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.donor-radio-group label {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin: 0;
+  font-weight: 400;
+}
+
+.donor-radio-group input,
+.donor-policy-row input {
+  accent-color: #e60023;
+}
+
+.donor-policy-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 28px;
+  color: #164b91;
+}
+
+.donor-policy-row .form-check-input {
+  margin: 0;
+  width: 19px;
+  height: 19px;
+}
+
+.donor-policy-row label {
+  margin: 0;
+}
+
+.donor-policy-row a {
+  color: #e60023;
+  text-decoration: underline;
+}
+
+.date-booking-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(190px, 0.9fr);
+  gap: 28px;
+}
+
+.date-section-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.date-section-title h2 {
+  margin: 0;
+  color: #101a3a;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.date-section-icon {
+  color: #e60023;
+  font-size: 27px;
+  font-weight: 700;
+}
+
+.calendar-month-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 18px 0 12px;
+  color: #101a3a;
+}
+
+.calendar-arrow {
+  padding: 2px 9px !important;
+  color: #1554a5 !important;
+  background: transparent !important;
+  border: 0 !important;
+  font-size: 25px !important;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 5px;
+  text-align: center;
+}
+
+.calendar-weekday {
+  padding: 5px 0;
+  color: #64748b;
+  font-size: 12px;
+}
+
+.calendar-day {
+  min-height: 34px;
+  border: 0;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #1554a5;
+}
+
+.calendar-day:hover:not(:disabled),
+.calendar-day-selected {
+  background: #e60023;
+  color: #ffffff;
+}
+
+.calendar-day:disabled {
+  color: #cbd5e1;
+  cursor: not-allowed;
+}
+
+.calendar-empty {
+  visibility: hidden;
+}
+
+.time-section {
+  border-left: 1px solid #e8edf3;
+  padding-left: 24px;
+}
+
+.time-section-subtitle {
+  margin: 12px 0;
+  color: #1554a5;
+  font-size: 14px;
+}
+
+.time-slot {
+  display: block !important;
+  width: 100%;
+  min-height: 42px;
+  margin-bottom: 10px;
+  color: #101a3a !important;
+  border: 1px solid #dce4ee !important;
+  background: #ffffff !important;
+  font-weight: 600 !important;
+}
+
+.time-slot-selected {
+  color: #e60023 !important;
+  border: 1px solid #e60023 !important;
+  background: #fff5f5 !important;
+}
+
+.selected-date-label {
+  margin: 15px 0 0;
+  color: #1554a5;
+  text-align: center;
+}
+
+.appointment-confirm-panel,
+.not-eligible-panel {
+  max-width: 650px;
+  text-align: center;
+}
+
+.appointment-success-icon {
+  display: flex;
+  width: 92px;
+  height: 92px;
+  margin: 0 auto 18px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #fff0f2;
+  color: #e60023;
+  font-size: 62px;
+  font-weight: 700;
+}
+
+.appointment-summary {
+  max-width: 500px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.appointment-summary-row {
+  display: grid;
+  grid-template-columns: 35px 115px minmax(0, 1fr);
+  align-items: center;
+  gap: 10px;
+  margin: 13px 0;
+  color: #164b91;
+}
+
+.appointment-summary-row label {
+  margin: 0;
+}
+
+.appointment-summary-row strong {
+  color: #101a3a;
+  font-weight: 600;
+}
+
+.appointment-summary-icon {
+  color: #e60023;
+  font-size: 22px;
+  text-align: center;
+}
+
+.appointment-summary-row .form-select {
+  min-height: 39px;
+  border-color: #dce4ee;
+}
+
+.hospital-dashboard-panel {
+  max-width: 900px;
+}
+
+.hospital-dashboard-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.hospital-dashboard-title h2 {
+  margin: 0;
+  color: #101a3a;
+  font-size: 25px;
+  font-weight: 700;
+}
+
+.hospital-title-icon {
+  color: #e60023;
+  font-size: 32px;
+}
+
+.hospital-appointment-card {
+  margin-bottom: 20px;
+  padding: 16px;
+  border: 1px solid #e5eaf0;
+  border-radius: 8px;
+  background: #fffafa;
+}
+
+.hospital-appointment-card h3 {
+  color: #101a3a;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.hospital-appointment-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 25px;
+}
+
+.hospital-appointment-details p {
+  margin: 0;
+  color: #164b91;
+}
+
+.hospital-donor-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  overflow: hidden;
+  border: 1px solid #e5eaf0;
+  border-radius: 8px;
+}
+
+.hospital-donor-table th {
+  padding: 13px;
+  background: #f4f6f8;
+  color: #101a3a;
+  font-weight: 700;
+  text-align: left;
+}
+
+.hospital-donor-table td {
+  padding: 13px;
+  border-top: 1px solid #e5eaf0;
+  color: #1554a5;
+}
+
+.donation-secondary-button {
+  display: block;
+  margin: 22px auto 0;
+  padding: 9px 25px !important;
+  color: #e60023 !important;
+  border: 1px solid #e60023 !important;
+  background: #ffffff !important;
+}
+
+.not-eligible-icon {
+  display: flex;
+  width: 82px;
+  height: 82px;
+  margin: 0 auto 20px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #fff0f2;
+  color: #e60023;
+  font-size: 48px;
+  font-weight: 700;
+}
+
+.donation-home-banner {
+  margin: 15px 0 22px;
+}
+
+.donation-home-callout {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 20px 24px;
+  border: 1px solid #f0c2c8;
+  border-radius: 9px;
+  background: #fff8f8;
+}
+
+.donation-home-callout h2 {
+  margin: 0 0 5px;
+  color: #101a3a;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.donation-home-callout p {
+  margin: 0;
+  color: #1554a5;
+}
+
+.donation-primary-link {
+  display: inline-block;
+  padding: 11px 24px;
+  border-radius: 6px;
+  background: #e60023;
+  color: #ffffff !important;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.donation-primary-link:hover {
+  background: #c9001e;
+  color: #ffffff !important;
+}
+
+@media (max-width: 650px) {
+  .donation-panel {
+    padding: 20px 15px;
+  }
+
+  .blood-type-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .health-question-row {
+    grid-template-columns: 32px minmax(100px, 1fr);
+  }
+
+  .health-answer-buttons {
+    grid-column: 2;
+  }
+
+  .donor-detail-field {
+    grid-template-columns: 1fr;
+    gap: 7px;
+  }
+
+  .date-booking-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .time-section {
+    border-left: 0;
+    border-top: 1px solid #e8edf3;
+    padding: 20px 0 0;
+  }
+
+  .appointment-summary-row {
+    grid-template-columns: 30px 90px minmax(0, 1fr);
+  }
+
+  .donation-home-callout {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .hospital-donor-table th,
+  .hospital-donor-table td {
+    padding: 9px;
+    font-size: 13px;
+  }
+}

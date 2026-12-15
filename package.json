@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "bootstrap": "^5.3.8",
+    "react-hook": "^0.0.1",
+    "reactstrap": "^9.2.3",
+    "yup": "^1.7.1"
+  }
+}
